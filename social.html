@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>আমার সোশ্যাল মিডিয়া - ROMZAN EMPIRE</title>
+  <meta name="description" content="MD ROMJAN BEPARI-এর সোশ্যাল মিডিয়া লিংক।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="container" data-page="social">
+    <header class="page-head">
+      <h1>🔗 আমার সোশ্যাল মিডিয়া</h1>
+      <p class="muted">আমার সব সোশ্যাল মিডিয়া এক জায়গায়</p>
+    </header>
+    <div id="social-list" class="card social-card"></div>
+    <footer class="brand-foot">
+      <strong>ROMZAN EMPIRE</strong>
+      <span class="muted">Always Connected</span>
+    </footer>
+  </main>
+  <div id="site-footer"></div>
+  <div id="site-bottomnav"></div>
+  <button id="back-to-top" class="back-to-top" aria-label="উপরে যান">↑</button>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    (async function () {
+      const data = await loadJSON('social.json', { links: [] });
+      const list = document.getElementById('social-list');
+      if (!data.links || !data.links.length) {
+        list.innerHTML = '<p class="muted">সোশ্যাল মিডিয়া লিংক এখনও যুক্ত হয়নি।</p>';
+        return;
+      }
+      list.innerHTML = data.links.map(l => {
+        const badge = '<span class="platform-badge" style="background:' + escapeAttr(l.color || '#1f3a68') + '">' + escapeHTML(l.icon || (l.platform || '?').charAt(0)) + '</span>';
+        const btn = l.url
+          ? '<a class="visit-btn" href="' + escapeAttr(l.url) + '" target="_blank" rel="noopener">ভিজিট করুন →</a>'
+          : '<span class="visit-btn disabled">লিংক যুক্ত হয়নি</span>';
+        return '<div class="social-row">' + badge +
+          '<div class="social-info"><strong>' + escapeHTML(l.platform || '') + '</strong>' +
+          '<span class="muted">' + escapeHTML(l.label || '') + '</span></div>' + btn + '</div>';
+      }).join('');
+    })();
+  </script>
+</body>
+</html>

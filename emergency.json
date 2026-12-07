@@ -1,0 +1,21 @@
+{
+  "note": "শুধু যাচাইকৃত নম্বর যুক্ত করুন। নম্বর না থাকলে phone ফাঁকা রাখুন।",
+  "categories": [
+    {
+      "id": "national",
+      "title": "জাতীয় জরুরি সেবা",
+      "items": [
+        { "name": "জাতীয় জরুরি সেবা", "phone": "999", "address": "", "description": "সার্বক্ষণিক", "map": "" }
+      ]
+    },
+    { "id": "thana", "title": "শ্রীনগর থানা", "items": [] },
+    { "id": "ambulance", "title": "অ্যাম্বুলেন্স", "items": [] },
+    { "id": "hospital", "title": "হাসপাতাল", "items": [] },
+    { "id": "fire", "title": "ফায়ার সার্ভিস", "items": [] },
+    { "id": "electricity", "title": "বিদ্যুৎ অফিস", "items": [] },
+    { "id": "health", "title": "স্বাস্থ্যসেবা", "items": [] },
+    { "id": "blood", "title": "রক্তদাতা", "items": [] },
+    { "id": "women", "title": "নারী ও শিশু সহায়তা", "items": [] },
+    { "id": "other", "title": "অন্যান্য জরুরি যোগাযোগ", "items": [] }
+  ]
+}

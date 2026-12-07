@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>লাইভ টিভি (IPTV) - ROMZAN EMPIRE</title>
+  <meta name="description" content="ROMZAN EMPIRE লাইভ টিভি - বাংলাদেশি, ভারতীয়, আন্তর্জাতিক, সংবাদ ও বিনোদন চ্যানেল।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="container iptv-page">
+    <header class="page-head">
+      <h1>📺 লাইভ টিভি</h1>
+      <p class="muted">আপনার অধিকারে থাকা বা বৈধ স্ট্রিম চালানোর জন্য</p>
+    </header>
+
+    <section class="card player-card">
+      <div class="video-wrap" id="video-wrap">
+        <video id="player" playsinline controls></video>
+        <div class="video-overlay idle" id="v-idle">
+          <span>একটি চ্যানেল বাছাই করুন</span>
+        </div>
+        <div class="video-overlay" id="v-loading" hidden>
+          <div class="spinner" aria-hidden="true"></div>
+          <span>স্ট্রিম লোড হচ্ছে...</span>
+        </div>
+        <div class="video-overlay error" id="v-error" hidden>
+          <span id="v-error-text"></span>
+          <button class="ctrl-btn" id="v-retry">আবার চেষ্টা করুন</button>
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <button class="ctrl-btn" id="btn-prev" aria-label="আগের চ্যানেল">⏮ আগের</button>
+        <button class="ctrl-btn" id="btn-next" aria-label="পরের চ্যানেল">পরের ⏭</button>
+        <label class="vol-label">🔊 <input type="range" id="volume" min="0" max="1" step="0.05" value="1" aria-label="ভলিউম"></label>
+        <button class="ctrl-btn" id="btn-fs">⛶ ফুলস্ক্রিন</button>
+      </div>
+
+      <div class="now-playing">
+        <img id="np-logo" class="np-logo" alt="" hidden>
+        <div class="np-info">
+          <strong id="np-name">কোনো চ্যানেল নির্বাচিত নয়</strong>
+          <span class="muted small" id="np-cat"></span>
+        </div>
+        <button class="fav-btn" id="btn-fav" aria-label="ফেবারিটে যোগ করুন">☆</button>
+      </div>
+    </section>
+
+    <section class="card toolbar">
+      <input type="search" id="ch-search" placeholder="চ্যানেল খুঁজুন..." autocomplete="off">
+      <select id="country-filter" aria-label="দেশ ফিল্টার">
+        <option value="">সব দেশ</option>
+      </select>
+      <div class="filter-row" id="cat-filters"></div>
+      <div class="tab-row" id="tab-row">
+        <button class="chip active" data-tab="all">সব</button>
+        <button class="chip" data-tab="fav">ফেবারিট</button>
+        <button class="chip" data-tab="recent">সাম্প্রতিক</button>
+      </div>
+    </section>
+
+    <section class="card ch-card">
+      <div id="ch-list" class="ch-list"></div>
+    </section>
+
+    <section class="card import-card">
+      <h2 class="cat-title">M3U প্লেলিস্ট ইমপোর্ট</h2>
+      <input type="file" id="m3u-file" accept=".m3u,.m3u8,.txt">
+      <p class="muted small" id="import-msg"></p>
+      <button class="ctrl-btn" id="btn-export">channels.json হিসেবে সংরক্ষণ</button>
+      <p class="muted small">ইমপোর্ট করা চ্যানেল শুধু এই ব্রাউজারে থাকবে। স্থায়ীভাবে যুক্ত করতে এক্সপোর্ট করা ফাইলটি GitHub-এ data/channels.json হিসেবে আপলোড করুন।</p>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-bottomnav"></div>
+  <button id="back-to-top" class="back-to-top" aria-label="উপরে যান">↑</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="iptv.js"></script>
+</body>
+</html>

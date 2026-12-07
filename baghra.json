@@ -1,0 +1,24 @@
+{
+  "name": "বাঘড়া ইউনিয়ন",
+  "intro": "",
+  "history": "",
+  "info": [
+    { "label": "ওয়ার্ড সংখ্যা", "value": "" },
+    { "label": "গ্রাম সংখ্যা", "value": "" }
+  ],
+  "sections": [
+    { "id": "parishad", "title": "ইউনিয়ন পরিষদ", "icon": "🏛️", "items": [] },
+    { "id": "chairman", "title": "চেয়ারম্যান", "icon": "👤", "items": [] },
+    { "id": "members", "title": "মেম্বার", "icon": "👥", "items": [] },
+    { "id": "wards", "title": "ওয়ার্ডভিত্তিক তথ্য", "icon": "🗺️", "items": [] },
+    { "id": "villages", "title": "ইউনিয়নের গ্রামসমূহ", "icon": "🏡", "items": [] },
+    { "id": "schools", "title": "শিক্ষা প্রতিষ্ঠান", "icon": "🎓", "items": [] },
+    { "id": "madrasas", "title": "মাদ্রাসা", "icon": "📚", "items": [] },
+    { "id": "mosques", "title": "মসজিদ", "icon": "🕌", "items": [] },
+    { "id": "health", "title": "হাসপাতাল ও ক্লিনিক", "icon": "🏥", "items": [] },
+    { "id": "markets", "title": "বাজার", "icon": "🛍️", "items": [] },
+    { "id": "govt", "title": "সরকারি সেবা", "icon": "📋", "items": [] },
+    { "id": "phones", "title": "গুরুত্বপূর্ণ ফোন নম্বর", "icon": "📞", "items": [] }
+  ],
+  "gallery": []
+}

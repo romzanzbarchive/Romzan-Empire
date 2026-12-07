@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>জরুরি সেবা - ROMZAN EMPIRE</title>
+  <meta name="description" content="শ্রীনগর উপজেলার জরুরি যোগাযোগ তথ্য।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="container" data-page="emergency">
+    <header class="page-head">
+      <h1>🚨 জরুরি সেবা</h1>
+      <p class="muted">শ্রীনগর উপজেলার জরুরি যোগাযোগ</p>
+    </header>
+    <a class="emergency-banner" href="tel:999">
+      <span class="eb-label">জাতীয় জরুরি সেবা</span>
+      <span class="eb-number">৯৯৯</span>
+      <span class="eb-sub">সার্বক্ষণিক (কল করতে চাপুন)</span>
+    </a>
+    <div class="filter-row" id="em-filters"></div>
+    <div id="em-list"></div>
+    <p class="notice">এখানে শুধু যাচাইকৃত নম্বর প্রকাশ করা হবে। নম্বর না থাকলে ফাঁকা দেখাবে।</p>
+  </main>
+  <div id="site-footer"></div>
+  <div id="site-bottomnav"></div>
+  <button id="back-to-top" class="back-to-top" aria-label="উপরে যান">↑</button>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    (async function () {
+      const data = await loadJSON('emergency.json', { categories: [] });
+      const filters = document.getElementById('em-filters');
+      const list = document.getElementById('em-list');
+
+      function render(catId) {
+        const cats = data.categories.filter(c => catId === 'all' || c.id === catId);
+        list.innerHTML = cats.map(cat => {
+          const items = cat.items || [];
+          const body = items.length
+            ? items.map(it => {
+                const call = it.phone
+                  ? '<a class="call-btn" href="tel:' + escapeAttr(it.phone) + '" aria-label="কল করুন">📞</a>'
+                  : '';
+                const map = it.map
+                  ? '<a class="map-link" href="' + escapeAttr(it.map) + '" target="_blank" rel="noopener">ম্যাপে দেখুন</a>'
+                  : '';
+                return '<div class="em-item">' +
+                  '<div class="em-info"><strong>' + escapeHTML(it.name || '') + '</strong>' +
+                  (it.phone ? '<span class="em-phone">' + escapeHTML(it.phone) + '</span>' : '<span class="muted">নম্বর যাচাই চলছে</span>') +
+                  (it.address ? '<span class="muted">' + escapeHTML(it.address) + '</span>' : '') +
+                  (it.description ? '<span class="muted small">' + escapeHTML(it.description) + '</span>' : '') +
+                  map + '</div>' + call + '</div>';
+              }).join('')
+            : '<p class="muted">এই ক্যাটাগরির তথ্য এখনও যোগ করা হয়নি।</p>';
+          return '<section class="card em-cat"><h2 class="cat-title">' + escapeHTML(cat.title) + '</h2>' + body + '</section>';
+        }).join('');
+      }
+
+      filters.innerHTML = '<button class="chip active" data-cat="all">সব</button>' +
+        data.categories.map(c => '<button class="chip" data-cat="' + escapeAttr(c.id) + '">' + escapeHTML(c.title) + '</button>').join('');
+
+      filters.addEventListener('click', e => {
+        const btn = e.target.closest('.chip');
+        if (!btn) return;
+        filters.querySelectorAll('.chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        render(btn.dataset.cat);
+      });
+
+      render('all');
+    })();
+  </script>
+</body>
+</html>

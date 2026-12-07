@@ -1,0 +1,20 @@
+{
+  "name": "রুদ্রপাড়া",
+  "intro": "",
+  "history": "",
+  "info": [
+    { "label": "অবস্থান", "value": "" },
+    { "label": "জনসংখ্যা", "value": "" }
+  ],
+  "sections": [
+    { "id": "places", "title": "গুরুত্বপূর্ণ স্থান", "icon": "📍", "items": [] },
+    { "id": "mosques", "title": "মসজিদ", "icon": "🕌", "items": [] },
+    { "id": "schools", "title": "শিক্ষা প্রতিষ্ঠান", "icon": "🎓", "items": [] },
+    { "id": "markets", "title": "বাজার", "icon": "🛍️", "items": [] },
+    { "id": "health", "title": "হাসপাতাল ও ক্লিনিক", "icon": "🏥", "items": [] },
+    { "id": "transport", "title": "যোগাযোগ ব্যবস্থা", "icon": "🚌", "items": [] },
+    { "id": "phones", "title": "গুরুত্বপূর্ণ ফোন নম্বর", "icon": "📞", "items": [] },
+    { "id": "local", "title": "স্থানীয় প্রয়োজনীয় তথ্য", "icon": "ℹ️", "items": [] }
+  ],
+  "gallery": []
+}

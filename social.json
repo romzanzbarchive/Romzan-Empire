@@ -1,0 +1,10 @@
+{
+  "links": [
+    { "platform": "Facebook", "label": "আমার ফেসবুক পেজ", "url": "", "color": "#1877F2", "icon": "f" },
+    { "platform": "YouTube", "label": "আমার ইউটিউব চ্যানেল", "url": "", "color": "#FF0000", "icon": "▶" },
+    { "platform": "TikTok", "label": "আমার টিকটক", "url": "", "color": "#111111", "icon": "♪" },
+    { "platform": "Instagram", "label": "আমার ইনস্টাগ্রাম", "url": "", "color": "#E1306C", "icon": "◎" },
+    { "platform": "WhatsApp", "label": "আমার হোয়াটসঅ্যাপ", "url": "", "color": "#25D366", "icon": "✆" },
+    { "platform": "Telegram", "label": "আমার টেলিগ্রাম", "url": "", "color": "#229ED9", "icon": "➤" }
+  ]
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROMZAN EMPIRE - আপনার এলাকার তথ্য, জরুরি সেবা ও ডিজিটাল বিনোদন</title>
+  <meta name="description" content="ROMZAN EMPIRE - আপনার এলাকার তথ্য, জরুরি সেবা ও ডিজিটাল বিনোদনের এক ঠিকানা।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="container" data-page="index">
+    <section class="hero card-hero">
+      <div class="owner-photo">
+        <img src="owner.jpg" alt="MD ROMJAN BEPARI" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        <span class="owner-placeholder" aria-hidden="true">👤</span>
+      </div>
+      <div class="welcome-box">
+        <strong>স্বাগতম!</strong>
+        <span>ROMZAN EMPIRE-এ</span>
+      </div>
+      <p class="hero-tagline">আপনার এলাকার তথ্য, জরুরি সেবা ও ডিজিটাল বিনোদনের এক ঠিকানা।</p>
+    </section>
+
+    <section>
+      <h2 class="section-title">গুরুত্বপূর্ণ শর্টকাট</h2>
+      <div class="shortcut-grid">
+        <a class="shortcut" href="iptv.html"><span class="sc-icon">📺</span><span>লাইভ টিভি</span></a>
+        <a class="shortcut" href="emergency.html"><span class="sc-icon">🚨</span><span>জরুরি সেবা</span></a>
+        <a class="shortcut" href="rudrapara.html"><span class="sc-icon">🏡</span><span>রুদ্রপাড়া গ্রাম</span></a>
+        <a class="shortcut" href="baghra.html"><span class="sc-icon">🏛️</span><span>বাঘড়া ইউনিয়ন</span></a>
+        <a class="shortcut" href="sreenagar.html"><span class="sc-icon">📍</span><span>শ্রীনগর উপজেলা</span></a>
+        <a class="shortcut" href="about.html"><span class="sc-icon">👤</span><span>আমার পরিচিতি</span></a>
+      </div>
+    </section>
+
+    <section>
+      <a class="emergency-banner" href="tel:999">
+        <span class="eb-label">জাতীয় জরুরি সেবা</span>
+        <span class="eb-number">৯৯৯</span>
+        <span class="eb-sub">সার্বক্ষণিক - কল করতে চাপুন</span>
+      </a>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2 class="section-title">লাইভ টিভি</h2>
+        <a class="link-more" href="iptv.html">সব দেখুন →</a>
+      </div>
+      <div class="card" id="iptv-preview">
+        <p class="muted">IPTV চ্যানেল শীঘ্রই যুক্ত হবে।</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2 class="section-title">সর্বশেষ আপডেট</h2>
+      </div>
+      <div id="updates-list" class="card">
+        <p class="muted">এখনও কোনো আপডেট নেই।</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">সোশ্যাল মিডিয়া</h2>
+      <a class="card link-card" href="social.html">
+        <span>আমার সব সোশ্যাল মিডিয়া লিংক দেখুন</span>
+        <span class="arrow">→</span>
+      </a>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-bottomnav"></div>
+  <button id="back-to-top" class="back-to-top" aria-label="উপরে যান">↑</button>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    (async function () {
+      const channels = await loadJSON('channels.json', []);
+      const updates = await loadJSON('updates.json', { updates: [] });
+
+      const preview = document.getElementById('iptv-preview');
+      if (Array.isArray(channels) && channels.length) {
+        preview.innerHTML = '<div class="channel-preview-row">' +
+          channels.slice(0, 6).map(c =>
+            '<a class="channel-chip" href="iptv.html">' + escapeHTML(c.name) + '</a>'
+          ).join('') + '</div>';
+      }
+
+      const list = document.getElementById('updates-list');
+      if (updates.updates && updates.updates.length) {
+        list.innerHTML = updates.updates.map(u =>
+          '<div class="update-item"><strong>' + escapeHTML(u.title || '') + '</strong>' +
+          '<span class="muted">' + escapeHTML(u.date || '') + '</span>' +
+          '<p>' + escapeHTML(u.text || '') + '</p></div>'
+        ).join('');
+      }
+    })();
+  </script>
+</body>
+</html>

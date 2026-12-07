@@ -1,0 +1,17 @@
+{
+  "name": "শ্রীনগর উপজেলা",
+  "intro": "",
+  "history": "",
+  "info": [],
+  "sections": [
+    { "id": "emergency", "title": "জরুরি যোগাযোগ", "icon": "🚨", "items": [] },
+    { "id": "thana", "title": "থানা", "icon": "👮", "items": [] },
+    { "id": "fire", "title": "ফায়ার সার্ভিস", "icon": "🚒", "items": [] },
+    { "id": "hospitals", "title": "হাসপাতাল", "icon": "🏥", "items": [] },
+    { "id": "govt-offices", "title": "সরকারি অফিস", "icon": "🏛️", "items": [] },
+    { "id": "schools", "title": "শিক্ষা প্রতিষ্ঠান", "icon": "🎓", "items": [] },
+    { "id": "important", "title": "গুরুত্বপূর্ণ প্রতিষ্ঠান", "icon": "⭐", "items": [] },
+    { "id": "govt-services", "title": "সরকারি সেবা", "icon": "📋", "items": [] }
+  ],
+  "gallery": []
+}
