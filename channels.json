@@ -1,1619 +1,1746 @@
 [
   {
     "id": 1,
-    "name": "Bangla Vision (720p)",
-    "logo": "",
-    "url": "https://tvsen5.aynaott.com/banglavision/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "FIFA+",
+    "logo": "https://s3.aynaott.com/storage/dc25a8382341855cd9847537971d869c",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8"
   },
   {
     "id": 2,
-    "name": "Ekushey TV (480p)",
-    "logo": "",
-    "url": "https://ekusheyserver.com/etvlivesn.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Sports First TV",
+    "logo": "https://s3.aynaott.com/storage/748d28752dcf95740561f1ac39e15fc3",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8"
   },
   {
     "id": 3,
-    "name": "News 21 Bangla TV (1080p)",
-    "logo": "",
-    "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "NBC Sports",
+    "logo": "https://s3.aynaott.com/storage/0a241a80bf51d2c3b3722531706ce086",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8"
   },
   {
     "id": 4,
-    "name": "NTV (720p)",
-    "logo": "",
-    "url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Goal TV",
+    "logo": "https://s3.aynaott.com/storage/495e1816602db61aa4c2a348a257bd0a",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8"
   },
   {
     "id": 5,
-    "name": "NTV (Bangladesh) (720p)",
-    "logo": "https://i.imgur.com/l75bDTx.png",
-    "url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Xtrem Sports",
+    "logo": "https://s3.aynaott.com/storage/e1749cf3040f11c63e722c941f213927",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8"
   },
   {
     "id": 6,
-    "name": "Bangla Jago (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png",
-    "url": "https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "WOF 1",
+    "logo": "https://s3.aynaott.com/storage/1a580ee2636a0c4761e623bc131ba7a6",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8"
   },
   {
     "id": 7,
-    "name": "BHI Channel (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png",
-    "url": "https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "More Then Sports TV",
+    "logo": "https://s3.aynaott.com/storage/39174e32d4f8d29a95c881637fe1ecdb",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8"
   },
   {
     "id": 8,
-    "name": "High News (480p)",
-    "logo": "https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png",
-    "url": "https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Bahrain Sports 1",
+    "logo": "https://s3.aynaott.com/storage/f55bea3263be1af187fe1122e4f44142",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
   },
   {
     "id": 9,
-    "name": "News Live Bangla (576p)",
-    "logo": "https://papaji.freetvindia.com/media/News_Live_Bangla.png",
-    "url": "https://cdn.pishow.tv/ott/live/10003/master.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Speed Sports 1",
+    "logo": "https://s3.aynaott.com/storage/06f5b193bfa4d31310ee934eb3c2222e",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8"
   },
   {
     "id": 10,
-    "name": "NK TV Bangla (576p)",
-    "logo": "https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg",
-    "url": "https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Sports Fishing TV",
+    "logo": "https://s3.aynaott.com/storage/fede32688e783945fed0473f3b0daf23",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8"
   },
   {
     "id": 11,
-    "name": "Probashi TV News (1080p)",
-    "logo": "https://i.imgur.com/7oTsfQ4.png",
-    "url": "http://158.69.24.53:8080/probashi_tv/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Gazi TV",
+    "logo": "",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8"
   },
   {
     "id": 12,
-    "name": "Raatdin Bangla (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png",
-    "url": "https://server.playontv.in/raatdinbangla/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "DD Sports",
+    "logo": "",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/13/master.m3u8"
   },
   {
     "id": 13,
-    "name": "Tara TV (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png",
-    "url": "https://stream.ottlive.co.in/taratv/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "DD Sports HD",
+    "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
   },
   {
     "id": 14,
-    "name": "ZillarBarta News (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png",
-    "url": "https://server.zillarbarta.com/zillarbarta/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "DW News",
+    "logo": "https://s3.aynaott.com/storage/0ce159bdea29fce7e3e85d12bc8a10c5",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
   },
   {
     "id": 15,
-    "name": "Movie Bangla",
-    "logo": "",
-    "url": "http://alvetv.com/moviebanglatv/8080/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Fox Weather",
+    "logo": "https://s3.aynaott.com/storage/6dd20ecde19ea3f6b6cf6c040701973e",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://247wlive.foxweather.com/stream/index.m3u8"
   },
   {
     "id": 16,
-    "name": "Sonar Bangla (360p)",
-    "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
-    "url": "https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "TRT World",
+    "logo": "https://s3.aynaott.com/storage/f63d4aad95532175f7f44be439f74111",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
   },
   {
     "id": 17,
-    "name": "Duronto TV",
-    "logo": "https://s3.aynaott.com/storage/51f1530c076c027e431bf18a49613f0b",
-    "url": "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "ABN",
+    "logo": "https://s3.aynaott.com/storage/9882913a8d68aa99c0501b64749d6320",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8"
   },
   {
     "id": 18,
-    "name": "Channel S (720p)",
-    "logo": "",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Wion",
+    "logo": "https://s3.aynaott.com/storage/671cfb22f8d0362ae01403b6e748f2e2",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8"
   },
   {
     "id": 19,
-    "name": "Channel S (Bangladesh) (720p)",
-    "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "AccuWeather",
+    "logo": "https://s3.aynaott.com/storage/21992f5e8529a9d2a94b6edf917dbd8f",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8"
   },
   {
     "id": 20,
-    "name": "My TV (480p)",
-    "logo": "",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Sky News Weather",
+    "logo": "https://s3.aynaott.com/storage/78b7ab973209ec06346cf8acfd8544cd",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8"
   },
   {
     "id": 21,
-    "name": "My TV (Bangladesh) (480p)",
-    "logo": "https://i.imgur.com/475qK5T.png",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Weather SPY",
+    "logo": "https://s3.aynaott.com/storage/b0bdea4df810e2d46f689cbb6c990c91",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8"
   },
   {
     "id": 22,
-    "name": "NAN TV (720p)",
-    "logo": "",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Awaaz India",
+    "logo": "https://s3.aynaott.com/storage/6f17785db48e7b5fb68b7d441ad3ad10",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8"
   },
   {
     "id": 23,
-    "name": "Rajdhani TV (1080p)",
-    "logo": "",
-    "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "India Today",
+    "logo": "https://s3.aynaott.com/storage/49b496bca6d7c67d53431e9238f83397",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
   },
   {
     "id": 24,
-    "name": "Enter 10 Bangla",
-    "logo": "https://s3.aynaott.com/storage/2b00567c538d392c8050124f0064c4a1",
-    "url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "News Nation",
+    "logo": "https://s3.aynaott.com/storage/1001f1d96d63da3ced733a843613b6e0",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8"
   },
   {
     "id": 25,
-    "name": "Enterr 10 Bangla (720p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png",
-    "url": "https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "World War TV",
+    "logo": "https://s3.aynaott.com/storage/1e7dc35fdb26ce3aca17b41fae1aa56f",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8"
   },
   {
     "id": 26,
-    "name": "ATN Bangla UK (576p)",
-    "logo": "https://i.imgur.com/vFpjggf.png",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Bangla Vision",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://tvsen5.aynaott.com/banglavision/index.m3u8"
   },
   {
     "id": 27,
-    "name": "DesheBideshe TV",
-    "logo": "https://i.imgur.com/Ek1Ohj6.png",
-    "url": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Ekushey TV",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://ekusheyserver.com/etvlivesn.m3u8"
   },
   {
     "id": 28,
-    "name": "Doyel TV (1080p)",
-    "logo": "https://i.imgur.com/8pR8Q4J.png",
-    "url": "https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "News 21 Bangla TV",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
   },
   {
     "id": 29,
-    "name": "Friends TV (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Friends_TV.png",
-    "url": "https://server.playontv.in/friendstv/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "NTV",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8"
   },
   {
     "id": 30,
-    "name": "JonmoBhumi TV (720p)",
-    "logo": "https://i.imgur.com/2snahLk.png",
-    "url": "https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "4TV News",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8"
   },
   {
     "id": 31,
-    "name": "KTV Bangla (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png",
-    "url": "https://stream.ottlive.co.in/ktvbangla/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "AKD Calcutta News",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/237/master.m3u8"
   },
   {
     "id": 32,
-    "name": "R Plus (1080p)",
-    "logo": "https://i.imgur.com/XUnWcZF.png",
-    "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Bansal News",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1051/master.m3u8"
   },
   {
     "id": 33,
-    "name": "Sristi TV (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png",
-    "url": "https://stream.ottlive.co.in/sristitv/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "BRK News",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1037/master.m3u8"
   },
   {
     "id": 34,
-    "name": "U Bangla (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png",
-    "url": "https://stream.ottlive.co.in/ubangla/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "DD Uttarakhand",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/17/master.m3u8"
   },
   {
     "id": 35,
-    "name": "Zodiak TV (1080p)",
-    "logo": "https://i.imgur.com/gE166hZ.jpeg",
-    "url": "https://ranacable.duckdns.org/ZodiakTv/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "INews",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/411/master.m3u8"
   },
   {
     "id": 36,
-    "name": "ZB Cinema (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png",
-    "url": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8",
-    "category": "বাংলাদেশি চ্যানেল"
+    "name": "Kairali News",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1469/master.m3u8"
   },
   {
     "id": 37,
-    "name": "DD Uttarakhand (720p)",
+    "name": "News 1st",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/17/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/268/master.m3u8"
   },
   {
     "id": 38,
-    "name": "Polimer TV (720p)",
+    "name": "News Daily 24",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1241/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/10009/master.m3u8"
   },
   {
     "id": 39,
-    "name": "Santvani Channel (576p)",
+    "name": "News J",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/475/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1279/master.m3u8"
   },
   {
     "id": 40,
-    "name": "Vendhar TV (576p)",
+    "name": "News Live",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1271/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/10011/master.m3u8"
   },
   {
     "id": 41,
-    "name": "Goldmines Movies (576p)",
+    "name": "Polimer TV",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1461/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1241/master.m3u8"
   },
   {
     "id": 42,
-    "name": "Maha Movie (576p)",
+    "name": "PTC News",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/10007/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1502/master.m3u8"
   },
   {
     "id": 43,
-    "name": "Oscar Movies Bhojpuri (720p)",
+    "name": "Santvani Channel",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/233/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/475/master.m3u8"
   },
   {
     "id": 44,
-    "name": "10 TV (576p)",
+    "name": "Swadesh News",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/391/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/465/master.m3u8"
   },
   {
     "id": 45,
-    "name": "99TV (720p)",
+    "name": "T News",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1211/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/385/master.m3u8"
   },
   {
     "id": 46,
-    "name": "Anjan TV (576p)",
+    "name": "V6 News",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/993/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/389/master.m3u8"
   },
   {
     "id": 47,
-    "name": "Aradana TV (576p)",
+    "name": "Vendhar TV",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/961/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1271/master.m3u8"
   },
   {
     "id": 48,
-    "name": "Bhakthi TV (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/397/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "ABP Ananda",
+    "logo": "https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8"
   },
   {
     "id": 49,
-    "name": "BIG TV (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1059/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "AKD Calcutta News",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://live.legitpro.co.in/cnnnews/index.m3u8"
   },
   {
     "id": 50,
-    "name": "Channel WIN (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/229/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Akhon Kolkata",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8"
   },
   {
     "id": 51,
-    "name": "Chithiram (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Bangla Jago",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8"
   },
   {
     "id": 52,
-    "name": "CVR English (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/425/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "BHI Channel",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8"
   },
   {
     "id": 53,
-    "name": "CVR OM Spiritual (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/957/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "CTVN AKD Plus",
+    "logo": "https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://live.legitpro.co.in/ctvnakdplus/index.m3u8"
   },
   {
     "id": 54,
-    "name": "DD Bharati (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/10/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Headlines Tripura",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Headlines_Tripura.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8"
   },
   {
     "id": 55,
-    "name": "DD Bihar (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/35/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "High News",
+    "logo": "https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8"
   },
   {
     "id": 56,
-    "name": "DD Chhattisgarh (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/15/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Kolkata TV",
+    "logo": "https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.ottlive.co.in/kolkatatv/index.m3u8"
   },
   {
     "id": 57,
-    "name": "DD Kisan (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/9/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "News18 Bangla",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_BANGLA/images/LOGO_HD/image.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8"
   },
   {
     "id": 58,
-    "name": "DD Madhya Pradesh (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/31/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "News Live Bangla",
+    "logo": "https://papaji.freetvindia.com/media/News_Live_Bangla.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/10003/master.m3u8"
   },
   {
     "id": 59,
-    "name": "DD National SD (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/11/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "NK TV Bangla",
+    "logo": "https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8"
   },
   {
     "id": 60,
-    "name": "DD Rajasthan (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/34/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Onkar News",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/onkarnews.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://stream.ottlive.co.in/onkarnews/index.m3u8"
   },
   {
     "id": 61,
-    "name": "DD Saptagiri (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/22/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Probashi TV News",
+    "logo": "https://i.imgur.com/7oTsfQ4.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "http://158.69.24.53:8080/probashi_tv/index.m3u8"
   },
   {
     "id": 62,
-    "name": "DD Urdu (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/8/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Raatdin Bangla",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://server.playontv.in/raatdinbangla/index.m3u8"
   },
   {
     "id": 63,
-    "name": "DD Uttar Pradesh (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/36/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Republic Bangla",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOT_BANGLA/images/LOGO_HD/image.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/270/master.m3u8"
   },
   {
     "id": 64,
-    "name": "DD Yadagiri (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/21/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Tara TV",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://stream.ottlive.co.in/taratv/index.m3u8"
   },
   {
     "id": 65,
-    "name": "Fakt Marathi (720p) [Not 24/7]",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/10002/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "TV9 Bangla",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8"
   },
   {
     "id": 66,
-    "name": "Goldmines (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "ZillarBarta News",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://server.zillarbarta.com/zillarbarta/index.m3u8"
   },
   {
     "id": 67,
-    "name": "Gyandarshan (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/14/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Hindi Movie Classic 24",
+    "logo": "https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://vods2.aynaott.com/hindimovies/index.m3u8"
   },
   {
     "id": 68,
-    "name": "Hi Dost! (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/224/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Cowboy Movie Channel",
+    "logo": "https://s3.aynaott.com/storage/cb1ab052f5b733bbf600a7a8e3a1164b",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8"
   },
   {
     "id": 69,
-    "name": "Hindi Khabar (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1041/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Action Hollywood Movies",
+    "logo": "https://s3.aynaott.com/storage/baef6dd41c3ee6fabbb59bb8403cc1eb",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8"
   },
   {
     "id": 70,
-    "name": "Hindu Dharmam (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/959/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Movie Sphere",
+    "logo": "https://s3.aynaott.com/storage/4d343b446b1e7164bb7239bbe822a570",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
   },
   {
     "id": 71,
-    "name": "HMTV (720p)",
+    "name": "Movie Bangla",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/280/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "http://alvetv.com/moviebanglatv/8080/index.m3u8"
   },
   {
     "id": 72,
-    "name": "Hornbill TV (576p)",
+    "name": "Goldmines Movies",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1463/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1461/master.m3u8"
   },
   {
     "id": 73,
-    "name": "Jan TV (576p)",
+    "name": "Maha Movie",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/10004/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/10007/master.m3u8"
   },
   {
     "id": 74,
-    "name": "Jeevan TV (576p)",
+    "name": "Oscar Movies Bhojpuri",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1467/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/233/master.m3u8"
   },
   {
     "id": 75,
-    "name": "Jinvani Channel (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/989/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Jalsha Movies",
+    "logo": "https://i.imgur.com/25eWjX2.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8"
   },
   {
     "id": 76,
-    "name": "Kairali We (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1530/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Sonar Bangla",
+    "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8"
   },
   {
     "id": 77,
-    "name": "Kappa TV (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1123/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "ZB Cinema",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8"
   },
   {
     "id": 78,
-    "name": "Madhimugam TV (576p)",
+    "name": "Dhoom Music",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1476/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1456/master.m3u8"
   },
   {
     "id": 79,
-    "name": "Malai Murasu TV (720p) [Not 24/7]",
+    "name": "Music India",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1606/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/226/master.m3u8"
   },
   {
     "id": 80,
-    "name": "Manoranjan Grand (720p)",
+    "name": "Public Music",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1011/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/441/master.m3u8"
   },
   {
     "id": 81,
-    "name": "Manoranjan TV (720p)",
+    "name": "Sangeet Bangla",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1013/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8"
   },
   {
     "id": 82,
-    "name": "Media One (720p)",
+    "name": "Sangeet Bhojpuri",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1481/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1293/master.m3u8"
   },
   {
     "id": 83,
-    "name": "MK Six (720p) [Not 24/7]",
+    "name": "Sangeet Marathi",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1253/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1229/master.m3u8"
   },
   {
     "id": 84,
-    "name": "Nireekshana TV (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/965/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "ZB Music",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbmusic.png",
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://server.zillarbarta.com/zbmusic/index.m3u8"
   },
   {
     "id": 85,
-    "name": "Peppers TV (751p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1383/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Duronto TV",
+    "logo": "https://s3.aynaott.com/storage/51f1530c076c027e431bf18a49613f0b",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip"
   },
   {
     "id": 86,
-    "name": "PTC Chakde (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/449/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "TVCARiB Kids & Teens",
+    "logo": "https://s3.aynaott.com/storage/c6fde511a99e5134dbf12b77da386cb6",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8"
   },
   {
     "id": 87,
-    "name": "Public TV (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/439/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Dios Te Ve Kids",
+    "logo": "https://s3.aynaott.com/storage/6712a3c8a28689cfda4148faf095fa67",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://s.emisoras.tv:8081/diostevekids/index.m3u8"
   },
   {
     "id": 88,
-    "name": "Saam TV (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/437/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "PBS Kids",
+    "logo": "https://s3.aynaott.com/storage/e15930189f48df6d429c269bd1edea99",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8"
   },
   {
     "id": 89,
-    "name": "Sankara TV (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1135/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Azan TV",
+    "logo": "https://i.imgur.com/JlqS6I4.jpeg",
+    "category": "ইসলামিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8"
   },
   {
     "id": 90,
-    "name": "Shemaroo TV (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/230/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Iqra Bangla",
+    "logo": "https://i.imgur.com/BZBZAeC.png",
+    "category": "ইসলামিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8"
   },
   {
     "id": 91,
-    "name": "Studio One + (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/276/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "JTBS Classic",
+    "logo": "https://jtbsclassic.dpdns.org/logo.png",
+    "category": "অন্যান্য",
+    "country": "",
+    "stream_url": "https://jtbsclassic.dpdns.org/live.m3u8"
   },
   {
     "id": 92,
-    "name": "Swaraj Express SMBC (720p) [Not 24/7]",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/477/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Madani Channel Bangla",
+    "logo": "https://i.imgur.com/vIJTVia.png",
+    "category": "ইসলামিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
   },
   {
     "id": 93,
-    "name": "Tehzeeb TV (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/239/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "MTA1 World",
+    "logo": "https://i.imgur.com/bYiRfAg.png",
+    "category": "ইসলামিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8"
   },
   {
     "id": 94,
-    "name": "Thanthi TV (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1612/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "MTA2 Europe",
+    "logo": "https://i.imgur.com/aVts0sz.png",
+    "category": "ইসলামিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8"
   },
   {
     "id": 95,
-    "name": "Total TV Haryana (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1522/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "MTA6 Asia",
+    "logo": "https://i.imgur.com/nhCNPJI.png",
+    "category": "ইসলামিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8"
   },
   {
     "id": 96,
-    "name": "TV5 Kannada (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1526/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "MTA7 Asia",
+    "logo": "https://i.imgur.com/3Nl8Tpu.png",
+    "category": "ইসলামিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8"
   },
   {
     "id": 97,
-    "name": "Vanitha TV (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/393/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Peace TV Bangla",
+    "logo": "https://i.imgur.com/1ztVXUi.png",
+    "category": "ইসলামিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8"
   },
   {
     "id": 98,
-    "name": "Velicham TV (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/461/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "ZB Bhakti",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbbhakti.png",
+    "category": "অন্যান্য",
+    "country": "",
+    "stream_url": "https://server.zillarbarta.com/zbbhakti/index.m3u8"
   },
   {
     "id": 99,
-    "name": "AKD Calcutta News (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/237/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Drama 24",
+    "logo": "https://s3.aynaott.com/storage/08773290bf83a917aebc07810f12ed49",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://vods2.aynaott.com/gseriesDrama/index.m3u8"
   },
   {
     "id": 100,
-    "name": "AKD Calcutta News (1080p)",
-    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png",
-    "url": "https://live.legitpro.co.in/cnnnews/index.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Channel S",
+    "logo": "https://s3.aynaott.com/storage/342b1a51814ed9946fe36ac4999d82a2",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8"
   },
   {
     "id": 101,
-    "name": "Akhon Kolkata (478p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png",
-    "url": "https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Thikana",
+    "logo": "https://s3.aynaott.com/storage/6d1aaa03b84a69992940873fc11af8fc",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
   },
   {
     "id": 102,
-    "name": "CTVN AKD Plus (1080p)",
-    "logo": "https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540",
-    "url": "https://live.legitpro.co.in/ctvnakdplus/index.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Court TV",
+    "logo": "https://s3.aynaott.com/storage/7deacf82c7f75cf7aaee5e0935c3d2c8",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8"
   },
   {
     "id": 103,
-    "name": "Headlines Tripura (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Headlines_Tripura.png",
-    "url": "https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Adventure Earth",
+    "logo": "https://s3.aynaott.com/storage/13c04e44967d653c70eac9670b47fa5d",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8"
   },
   {
     "id": 104,
-    "name": "Kolkata TV (1080p)",
-    "logo": "https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540",
-    "url": "https://cdn.ottlive.co.in/kolkatatv/index.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Persiana Korea",
+    "logo": "https://s3.aynaott.com/storage/f24e50516ccf6b3e94a4ca749ccb3533",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://korhls.persiana.live/hls/stream.m3u8"
   },
   {
     "id": 105,
-    "name": "DD Tripura (504p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TRIPURA/images/LOGO_HD/image.png",
-    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "InTravel",
+    "logo": "https://s3.aynaott.com/storage/b35e9c1bcde3e6876892a22f91a9c4b5",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8"
   },
   {
     "id": 106,
-    "name": "Jalsha Movies (1080p)",
-    "logo": "https://i.imgur.com/25eWjX2.png",
-    "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "4k Travel",
+    "logo": "https://s3.aynaott.com/storage/6ccc7357c3d8d35770732126dd819596",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8"
   },
   {
     "id": 107,
-    "name": "Aakaash Aath (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540",
-    "url": "https://cdn.pishow.tv/ott/live/969/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Persiana Travel",
+    "logo": "https://s3.aynaott.com/storage/be9b48d87dcd7711cac19c17d8e01b27",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://ptravelhls.persiana.live/hls/stream.m3u8"
   },
   {
     "id": 108,
-    "name": "DD Bangla (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png?lock=720x540",
-    "url": "https://cdn.pishow.tv/ott/live/37/master.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Travel XP",
+    "logo": "https://s3.aynaott.com/storage/a676d2f5ddf6e5f978b3d51876dceecf",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8"
   },
   {
     "id": 109,
-    "name": "DD Bangla",
-    "logo": "https://s3.aynaott.com/storage/e5117c508d18adf0a3f2475eb1fd5a9d",
-    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Wild TV",
+    "logo": "https://s3.aynaott.com/storage/597c839e577e81813e44812cedc50892",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8"
   },
   {
     "id": 110,
-    "name": "Sony Aath (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png",
-    "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "OAN",
+    "logo": "https://s3.aynaott.com/storage/73820738ff3902737f987eb34612b26d",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8"
   },
   {
     "id": 111,
-    "name": "Star Jalsha HD (720p)",
-    "logo": "https://i.imgur.com/IlufzR5.png",
-    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "Discover Pakistan",
+    "logo": "https://s3.aynaott.com/storage/1b9208802bbf0cc01f1e8319b0ec633d",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8"
   },
   {
     "id": 112,
-    "name": "Zee Bangla HD (720p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
-    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
-    "category": "ভারতীয় চ্যানেল"
+    "name": "TV9 Bangla",
+    "logo": "https://s3.aynaott.com/storage/7b93f6be496c9fd25769b09970180c4c",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
   },
   {
     "id": 113,
-    "name": "FIFA+",
-    "logo": "https://s3.aynaott.com/storage/dc25a8382341855cd9847537971d869c",
-    "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "R Plus",
+    "logo": "https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
   },
   {
     "id": 114,
-    "name": "Sports First TV",
-    "logo": "https://s3.aynaott.com/storage/748d28752dcf95740561f1ac39e15fc3",
-    "url": "https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Rongeen TV",
+    "logo": "https://s3.aynaott.com/storage/296b530024a470f52313692636810e04",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8"
   },
   {
     "id": 115,
-    "name": "NBC Sports",
-    "logo": "https://s3.aynaott.com/storage/0a241a80bf51d2c3b3722531706ce086",
-    "url": "https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Bangla",
+    "logo": "https://s3.aynaott.com/storage/e5117c508d18adf0a3f2475eb1fd5a9d",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8"
   },
   {
     "id": 116,
-    "name": "Goal TV",
-    "logo": "https://s3.aynaott.com/storage/495e1816602db61aa4c2a348a257bd0a",
-    "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Enter 10 Bangla",
+    "logo": "https://s3.aynaott.com/storage/2b00567c538d392c8050124f0064c4a1",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8"
   },
   {
     "id": 117,
-    "name": "Xtrem Sports",
-    "logo": "https://s3.aynaott.com/storage/e1749cf3040f11c63e722c941f213927",
-    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Spice FM",
+    "logo": "https://s3.aynaott.com/storage/d51be74cd5c23e19cb7e8c81029c2af9",
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://stream.spicefmbd.com/stream.m3u8"
   },
   {
     "id": 118,
-    "name": "WOF 1",
-    "logo": "https://s3.aynaott.com/storage/1a580ee2636a0c4761e623bc131ba7a6",
-    "url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Relaks Radio",
+    "logo": "https://s3.aynaott.com/storage/2127a03bd8ebe021b6bff9bdcdfb1973",
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "http://stream.spicefmbd.com/stream.m3u8"
   },
   {
     "id": 119,
-    "name": "More Then Sports TV",
-    "logo": "https://s3.aynaott.com/storage/39174e32d4f8d29a95c881637fe1ecdb",
-    "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Saudia Radio",
+    "logo": "https://s3.aynaott.com/storage/76d7d7446ee57ec14ff67c1678725d19",
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8"
   },
   {
     "id": 120,
-    "name": "speed sports 1",
-    "logo": "https://s3.aynaott.com/storage/06f5b193bfa4d31310ee934eb3c2222e",
-    "url": "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Ananda TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8"
   },
   {
     "id": 121,
-    "name": "Sports Fishing TV",
-    "logo": "https://s3.aynaott.com/storage/fede32688e783945fed0473f3b0daf23",
-    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Channel S",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
   },
   {
     "id": 122,
-    "name": "DW News",
-    "logo": "https://s3.aynaott.com/storage/0ce159bdea29fce7e3e85d12bc8a10c5",
-    "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Deshi TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8"
   },
   {
     "id": 123,
-    "name": "Fox Weather",
-    "logo": "https://s3.aynaott.com/storage/6dd20ecde19ea3f6b6cf6c040701973e",
-    "url": "https://247wlive.foxweather.com/stream/index.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "M3U World 4K",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8"
   },
   {
     "id": 124,
-    "name": "TRT World",
-    "logo": "https://s3.aynaott.com/storage/f63d4aad95532175f7f44be439f74111",
-    "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Matribhumi TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "http://live.playmax.live/matribhumi/index.m3u8"
   },
   {
     "id": 125,
-    "name": "ABN",
-    "logo": "https://s3.aynaott.com/storage/9882913a8d68aa99c0501b64749d6320",
-    "url": "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "My TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8"
   },
   {
     "id": 126,
-    "name": "Wion",
-    "logo": "https://s3.aynaott.com/storage/671cfb22f8d0362ae01403b6e748f2e2",
-    "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "NAN TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8"
   },
   {
     "id": 127,
-    "name": "AccuWeather",
-    "logo": "https://s3.aynaott.com/storage/21992f5e8529a9d2a94b6edf917dbd8f",
-    "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Nexus TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8"
   },
   {
     "id": 128,
-    "name": "Sky News Weather",
-    "logo": "https://s3.aynaott.com/storage/78b7ab973209ec06346cf8acfd8544cd",
-    "url": "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Rajdhani TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
   },
   {
     "id": 129,
-    "name": "Weather SPY",
-    "logo": "https://s3.aynaott.com/storage/b0bdea4df810e2d46f689cbb6c990c91",
-    "url": "https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "9X Jhakaas",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/6/master.m3u8"
   },
   {
     "id": 130,
-    "name": "World War TV",
-    "logo": "https://s3.aynaott.com/storage/1e7dc35fdb26ce3aca17b41fae1aa56f",
-    "url": "https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "10 TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/391/master.m3u8"
   },
   {
     "id": 131,
-    "name": "Hindi Movie Classic 24",
-    "logo": "https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084",
-    "url": "https://vods2.aynaott.com/hindimovies/index.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "99TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1211/master.m3u8"
   },
   {
     "id": 132,
-    "name": "Cowboy Movie Channel",
-    "logo": "https://s3.aynaott.com/storage/cb1ab052f5b733bbf600a7a8e3a1164b",
-    "url": "https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "ABN Andhra Jyoti",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/407/master.m3u8"
   },
   {
     "id": 133,
-    "name": "Action Hollywood Movies",
-    "logo": "https://s3.aynaott.com/storage/baef6dd41c3ee6fabbb59bb8403cc1eb",
-    "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Anjan TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/993/master.m3u8"
   },
   {
     "id": 134,
-    "name": "Movie Sphere",
-    "logo": "https://s3.aynaott.com/storage/4d343b446b1e7164bb7239bbe822a570",
-    "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Aradana TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/961/master.m3u8"
   },
   {
     "id": 135,
-    "name": "TVCARiB Kids & Teens",
-    "logo": "https://s3.aynaott.com/storage/c6fde511a99e5134dbf12b77da386cb6",
-    "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Bhakthi TV",
+    "logo": "",
+    "category": "অন্যান্য",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/397/master.m3u8"
   },
   {
     "id": 136,
-    "name": "Dios Te Ve Kids",
-    "logo": "https://s3.aynaott.com/storage/6712a3c8a28689cfda4148faf095fa67",
-    "url": "https://s.emisoras.tv:8081/diostevekids/index.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "BIG TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1059/master.m3u8"
   },
   {
     "id": 137,
-    "name": "PBS Kids",
-    "logo": "https://s3.aynaott.com/storage/e15930189f48df6d429c269bd1edea99",
-    "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Channel WIN",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/229/master.m3u8"
   },
   {
     "id": 138,
-    "name": "Court TV",
-    "logo": "https://s3.aynaott.com/storage/7deacf82c7f75cf7aaee5e0935c3d2c8",
-    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "Chithiram",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8"
   },
   {
     "id": 139,
-    "name": "Adventure Earth",
-    "logo": "https://s3.aynaott.com/storage/13c04e44967d653c70eac9670b47fa5d",
-    "url": "https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "CVR English",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/425/master.m3u8"
   },
   {
     "id": 140,
-    "name": "Persiana Korea",
-    "logo": "https://s3.aynaott.com/storage/f24e50516ccf6b3e94a4ca749ccb3533",
-    "url": "https://korhls.persiana.live/hls/stream.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "CVR Health",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/395/master.m3u8"
   },
   {
     "id": 141,
-    "name": "InTravel",
-    "logo": "https://s3.aynaott.com/storage/b35e9c1bcde3e6876892a22f91a9c4b5",
-    "url": "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "CVR OM Spiritual",
+    "logo": "",
+    "category": "অন্যান্য",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/957/master.m3u8"
   },
   {
     "id": 142,
-    "name": "4k Travel",
-    "logo": "https://s3.aynaott.com/storage/6ccc7357c3d8d35770732126dd819596",
-    "url": "https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Bharati",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/10/master.m3u8"
   },
   {
     "id": 143,
-    "name": "Persiana Travel",
-    "logo": "https://s3.aynaott.com/storage/be9b48d87dcd7711cac19c17d8e01b27",
-    "url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Bihar",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/35/master.m3u8"
   },
   {
     "id": 144,
-    "name": "Travel XP",
-    "logo": "https://s3.aynaott.com/storage/a676d2f5ddf6e5f978b3d51876dceecf",
-    "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Chhattisgarh",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/15/master.m3u8"
   },
   {
     "id": 145,
-    "name": "Wild TV",
-    "logo": "https://s3.aynaott.com/storage/597c839e577e81813e44812cedc50892",
-    "url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD India",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/23/master.m3u8"
   },
   {
     "id": 146,
-    "name": "OAN",
-    "logo": "https://s3.aynaott.com/storage/73820738ff3902737f987eb34612b26d",
-    "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Kisan",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/9/master.m3u8"
   },
   {
     "id": 147,
-    "name": "Discover Pikstan",
-    "logo": "https://s3.aynaott.com/storage/1b9208802bbf0cc01f1e8319b0ec633d",
-    "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Madhya Pradesh",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/31/master.m3u8"
   },
   {
     "id": 148,
-    "name": "BEK TV News",
-    "logo": "https://s3.aynaott.com/storage/4eaf83274ee309489b535852b1780ad2",
-    "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD National",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/11/master.m3u8"
   },
   {
     "id": 149,
-    "name": "TBS",
-    "logo": "https://s3.aynaott.com/storage/45a768728c7514ba59d1a0ccf806e222",
-    "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Rajasthan",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/34/master.m3u8"
   },
   {
     "id": 150,
-    "name": "Power Turk",
-    "logo": "https://s3.aynaott.com/storage/c4f27e64c99b50629e7021b99ac9387a",
-    "url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Saptagiri",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/22/master.m3u8"
   },
   {
     "id": 151,
-    "name": "KTV Sport Plus",
-    "logo": "https://s3.aynaott.com/storage/b54495ee3cdd53ddaa19d1f98120f488",
-    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Urdu",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/8/master.m3u8"
   },
   {
     "id": 152,
-    "name": "Oman Sports TV",
-    "logo": "https://s3.aynaott.com/storage/33f87783637fc95fdb8837ba9344c9e9",
-    "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Uttar Pradesh",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/36/master.m3u8"
   },
   {
     "id": 153,
-    "name": "Bahrain Sports 1",
-    "logo": "https://s3.aynaott.com/storage/f55bea3263be1af187fe1122e4f44142",
-    "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
-    "category": "আন্তর্জাতিক চ্যানেল"
+    "name": "DD Yadagiri",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/21/master.m3u8"
   },
   {
     "id": 154,
-    "name": "India Today",
-    "logo": "https://s3.aynaott.com/storage/49b496bca6d7c67d53431e9238f83397",
-    "url": "https://feeds.intoday.in/hltapps/api/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "name": "Fakt Marathi",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/10002/master.m3u8"
   },
   {
     "id": 155,
-    "name": "News Nation",
-    "logo": "https://s3.aynaott.com/storage/1001f1d96d63da3ced733a843613b6e0",
-    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "name": "Goldmines",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8"
   },
   {
     "id": 156,
-    "name": "4TV News (576p)",
+    "name": "Gyandarshan",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/14/master.m3u8"
   },
   {
     "id": 157,
-    "name": "Bansal News (576p)",
+    "name": "Hi Dost!",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1051/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/224/master.m3u8"
   },
   {
     "id": 158,
-    "name": "BRK News (576p)",
+    "name": "Hindi Khabar",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1037/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1041/master.m3u8"
   },
   {
     "id": 159,
-    "name": "INews (720p)",
+    "name": "Hindu Dharmam",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "অন্যান্য",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/959/master.m3u8"
   },
   {
     "id": 160,
-    "name": "Kairali News (720p)",
+    "name": "HMTV",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1469/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/280/master.m3u8"
   },
   {
     "id": 161,
-    "name": "News 1st (576p)",
+    "name": "Hornbill TV",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/268/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1463/master.m3u8"
   },
   {
     "id": 162,
-    "name": "News Daily 24 (576p)",
+    "name": "Jan TV",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/10009/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/10004/master.m3u8"
   },
   {
     "id": 163,
-    "name": "News J (720p) [Not 24/7]",
+    "name": "Jeevan TV",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1279/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "অন্যান্য",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1467/master.m3u8"
   },
   {
     "id": 164,
-    "name": "News Live (576p)",
+    "name": "Jinvani Channel",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/10011/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "অন্যান্য",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/989/master.m3u8"
   },
   {
     "id": 165,
-    "name": "PTC News (576p)",
+    "name": "Kairali We",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1502/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1530/master.m3u8"
   },
   {
     "id": 166,
-    "name": "Swadesh News (720p)",
+    "name": "Kappa TV",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/465/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1123/master.m3u8"
   },
   {
     "id": 167,
-    "name": "T News (720p)",
+    "name": "Khushboo Bangla",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/385/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1473/master.m3u8"
   },
   {
     "id": 168,
-    "name": "V6 News (576p)",
+    "name": "Madhimugam TV",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/389/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1476/master.m3u8"
   },
   {
     "id": 169,
-    "name": "ABP Ananda (1080p)",
-    "logo": "https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540",
-    "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "name": "Malai Murasu TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1606/master.m3u8"
   },
   {
     "id": 170,
-    "name": "News18 Bangla (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_BANGLA/images/LOGO_HD/image.png",
-    "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "name": "Manoranjan Grand",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1011/master.m3u8"
   },
   {
     "id": 171,
-    "name": "Republic Bangla (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOT_BANGLA/images/LOGO_HD/image.png",
-    "url": "https://cdn.pishow.tv/ott/live/270/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "name": "Manoranjan TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1013/master.m3u8"
   },
   {
     "id": 172,
-    "name": "TV9 Bangla (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png",
-    "url": "https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "name": "Media One",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1481/master.m3u8"
   },
   {
     "id": 173,
-    "name": "TV9 Bangla",
-    "logo": "https://s3.aynaott.com/storage/7b93f6be496c9fd25769b09970180c4c",
-    "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "name": "MK Six",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1253/master.m3u8"
   },
   {
     "id": 174,
-    "name": "Onkar News (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/onkarnews.png",
-    "url": "https://stream.ottlive.co.in/onkarnews/index.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "name": "Nireekshana TV",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/965/master.m3u8"
   },
   {
     "id": 175,
-    "name": "Awaaz India",
-    "logo": "https://s3.aynaott.com/storage/6f17785db48e7b5fb68b7d441ad3ad10",
-    "url": "http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "name": "Orange Bangla TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1499/master.m3u8"
   },
   {
     "id": 176,
-    "name": "ABN Andhra Jyoti (576p)",
+    "name": "Peppers TV",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/407/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1383/master.m3u8"
   },
   {
     "id": 177,
-    "name": "DD India (no logo) (576p)",
+    "name": "PTC Chakde",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/23/master.m3u8",
-    "category": "সংবাদ চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/449/master.m3u8"
   },
   {
     "id": 178,
-    "name": "Azan TV",
-    "logo": "https://i.imgur.com/JlqS6I4.jpeg",
-    "url": "https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "Public TV",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/439/master.m3u8"
   },
   {
     "id": 179,
-    "name": "Iqra Bangla (576p)",
-    "logo": "https://i.imgur.com/BZBZAeC.png",
-    "url": "https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "R Plus Gold",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1231/master.m3u8"
   },
   {
     "id": 180,
-    "name": "JTBS Classic",
-    "logo": "https://jtbsclassic.dpdns.org/logo.png",
-    "url": "https://jtbsclassic.dpdns.org/live.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "Raj Musix Telugu",
+    "logo": "",
+    "category": "মিউজিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1213/master.m3u8"
   },
   {
     "id": 181,
-    "name": "Madani Channel Bangla (1080p)",
-    "logo": "https://i.imgur.com/vIJTVia.png",
-    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "Rupasi Bangla",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1039/master.m3u8"
   },
   {
     "id": 182,
-    "name": "MTA1 World (720p)",
-    "logo": "https://i.imgur.com/bYiRfAg.png",
-    "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "Saam TV",
+    "logo": "",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/437/master.m3u8"
   },
   {
     "id": 183,
-    "name": "MTA2 Europe (720p)",
-    "logo": "https://i.imgur.com/aVts0sz.png",
-    "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "Sankara TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1135/master.m3u8"
   },
   {
     "id": 184,
-    "name": "MTA6 Asia (1080p)",
-    "logo": "https://i.imgur.com/nhCNPJI.png",
-    "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "Shemaroo TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/230/master.m3u8"
   },
   {
     "id": 185,
-    "name": "MTA7 Asia (1080p)",
-    "logo": "https://i.imgur.com/3Nl8Tpu.png",
-    "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "Studio One +",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/276/master.m3u8"
   },
   {
     "id": 186,
-    "name": "Peace TV Bangla (1080p)",
-    "logo": "https://i.imgur.com/1ztVXUi.png",
-    "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "Swaraj Express SMBC",
+    "logo": "",
+    "category": "অন্যান্য",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/477/master.m3u8"
   },
   {
     "id": 187,
-    "name": "ZB Bhakti (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbbhakti.png",
-    "url": "https://server.zillarbarta.com/zbbhakti/index.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "Tehzeeb TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/239/master.m3u8"
   },
   {
     "id": 188,
-    "name": "Deen TV (576p)",
-    "logo": "https://i.imgur.com/Zp62Nbd.png",
-    "url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8",
-    "category": "ইসলামিক চ্যানেল"
+    "name": "Thanthi TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1612/master.m3u8"
   },
   {
     "id": 189,
-    "name": "Gazi TV (720p)",
+    "name": "Total TV Haryana",
     "logo": "",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8",
-    "category": "খেলাধুলার চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1522/master.m3u8"
   },
   {
     "id": 190,
-    "name": "DD Sports (720p)",
+    "name": "TV5 Kannada",
     "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/13/master.m3u8",
-    "category": "খেলাধুলার চ্যানেল"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1526/master.m3u8"
   },
   {
     "id": 191,
-    "name": "DD Sports HD (1080p)",
-    "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
-    "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
-    "category": "খেলাধুলার চ্যানেল"
+    "name": "Vanitha TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/393/master.m3u8"
   },
   {
     "id": 192,
-    "name": "FIFA+",
-    "logo": "https://s3.aynaott.com/storage/dc25a8382341855cd9847537971d869c",
-    "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8",
-    "category": "খেলাধুলার চ্যানেল"
+    "name": "Velicham TV",
+    "logo": "",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/461/master.m3u8"
   },
   {
     "id": 193,
-    "name": "NBC Sports",
-    "logo": "https://s3.aynaott.com/storage/0a241a80bf51d2c3b3722531706ce086",
-    "url": "https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8",
-    "category": "খেলাধুলার চ্যানেল"
+    "name": "Aakaash Aath",
+    "logo": "https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/969/master.m3u8"
   },
   {
     "id": 194,
-    "name": "Goal TV",
-    "logo": "https://s3.aynaott.com/storage/495e1816602db61aa4c2a348a257bd0a",
-    "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8",
-    "category": "খেলাধুলার চ্যানেল"
+    "name": "ATN Bangla UK",
+    "logo": "https://i.imgur.com/vFpjggf.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8"
   },
   {
     "id": 195,
-    "name": "Bahrain Sports 1",
-    "logo": "https://s3.aynaott.com/storage/f55bea3263be1af187fe1122e4f44142",
-    "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
-    "category": "খেলাধুলার চ্যানেল"
+    "name": "Cine Jomjomat",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Cine_Jomjomat.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8"
   },
   {
     "id": 196,
-    "name": "Oman Sports TV",
-    "logo": "https://s3.aynaott.com/storage/33f87783637fc95fdb8837ba9344c9e9",
-    "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
-    "category": "খেলাধুলার চ্যানেল"
+    "name": "DD Bangla",
+    "logo": "https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png?lock=720x540",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn.pishow.tv/ott/live/37/master.m3u8"
   },
   {
     "id": 197,
-    "name": "KTV Sport Plus",
-    "logo": "https://s3.aynaott.com/storage/b54495ee3cdd53ddaa19d1f98120f488",
-    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
-    "category": "খেলাধুলার চ্যানেল"
+    "name": "DD Tripura",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TRIPURA/images/LOGO_HD/image.png",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8"
   },
   {
     "id": 198,
-    "name": "Drama 24",
-    "logo": "https://s3.aynaott.com/storage/08773290bf83a917aebc07810f12ed49",
-    "url": "https://vods2.aynaott.com/gseriesDrama/index.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "Deen TV",
+    "logo": "https://i.imgur.com/Zp62Nbd.png",
+    "category": "ইসলামিক চ্যানেল",
+    "country": "",
+    "stream_url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8"
   },
   {
     "id": 199,
-    "name": "Thikana",
-    "logo": "https://s3.aynaott.com/storage/6d1aaa03b84a69992940873fc11af8fc",
-    "url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "DesheBideshe TV",
+    "logo": "https://i.imgur.com/Ek1Ohj6.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8"
   },
   {
     "id": 200,
-    "name": "Ananda TV (720p)",
-    "logo": "",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "Doyel TV",
+    "logo": "https://i.imgur.com/8pR8Q4J.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8"
   },
   {
     "id": 201,
-    "name": "Deshi TV (720p)",
-    "logo": "",
-    "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "Enterr 10 Bangla",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8"
   },
   {
     "id": 202,
-    "name": "Matribhumi TV (720p)",
-    "logo": "",
-    "url": "http://live.playmax.live/matribhumi/index.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "Friends TV",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Friends_TV.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://server.playontv.in/friendstv/index.m3u8"
   },
   {
     "id": 203,
-    "name": "Khushboo Bangla (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1473/master.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "JonmoBhumi TV",
+    "logo": "https://i.imgur.com/2snahLk.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8"
   },
   {
     "id": 204,
-    "name": "Orange Bangla TV (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1499/master.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "KTV Bangla",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://stream.ottlive.co.in/ktvbangla/index.m3u8"
   },
   {
     "id": 205,
-    "name": "Rupasi Bangla (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1039/master.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "R Plus",
+    "logo": "https://i.imgur.com/XUnWcZF.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8"
   },
   {
     "id": 206,
-    "name": "Channel S (United Kingdom) (576p)",
-    "logo": "https://i.imgur.com/hJxFLvF.png",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "R Plus Gold",
+    "logo": "https://i.imgur.com/dpI7XPC.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://stream.ottlive.co.in/rplusgold/index.m3u8"
   },
   {
     "id": 207,
-    "name": "Cine Jomjomat (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Cine_Jomjomat.png",
-    "url": "https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "Sony Aath",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "http://27.124.71.27/Sony_Aath/index.m3u8"
   },
   {
     "id": 208,
-    "name": "R Plus",
-    "logo": "https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1",
-    "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "Sristi TV",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png",
+    "category": "অন্যান্য",
+    "country": "",
+    "stream_url": "https://stream.ottlive.co.in/sristitv/index.m3u8"
   },
   {
     "id": 209,
-    "name": "Rongeen TV",
-    "logo": "https://s3.aynaott.com/storage/296b530024a470f52313692636810e04",
-    "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "Travelxp HD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8"
   },
   {
     "id": 210,
-    "name": "R Plus Gold (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1231/master.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "U Bangla",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://stream.ottlive.co.in/ubangla/index.m3u8"
   },
   {
     "id": 211,
-    "name": "R Plus Gold (1080p)",
-    "logo": "https://i.imgur.com/dpI7XPC.png",
-    "url": "https://stream.ottlive.co.in/rplusgold/index.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "Zee Bangla HD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
   },
   {
     "id": 212,
-    "name": "M3U World 4K (1080p)",
-    "logo": "",
-    "url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "Zodiak TV",
+    "logo": "https://i.imgur.com/gE166hZ.jpeg",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://ranacable.duckdns.org/ZodiakTv/index.m3u8"
   },
   {
     "id": 213,
-    "name": "Nexus TV (576p)",
-    "logo": "",
-    "url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8",
-    "category": "বিনোদন চ্যানেল"
+    "name": "KTV Sport Plus",
+    "logo": "https://s3.aynaott.com/storage/b54495ee3cdd53ddaa19d1f98120f488",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8"
   },
   {
     "id": 214,
-    "name": "Music India (720p) [Not 24/7]",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/226/master.m3u8",
-    "category": "মিউজিক চ্যানেল"
+    "name": "Oman Sports TV",
+    "logo": "https://s3.aynaott.com/storage/33f87783637fc95fdb8837ba9344c9e9",
+    "category": "খেলাধুলার চ্যানেল",
+    "country": "",
+    "stream_url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8"
   },
   {
     "id": 215,
-    "name": "Public Music (720p) [Not 24/7]",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/441/master.m3u8",
-    "category": "মিউজিক চ্যানেল"
+    "name": "BEK TV News",
+    "logo": "https://s3.aynaott.com/storage/4eaf83274ee309489b535852b1780ad2",
+    "category": "সংবাদ চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8"
   },
   {
     "id": 216,
-    "name": "Sangeet Bangla (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8",
-    "category": "মিউজিক চ্যানেল"
+    "name": "TBS",
+    "logo": "https://s3.aynaott.com/storage/45a768728c7514ba59d1a0ccf806e222",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8"
   },
   {
     "id": 217,
-    "name": "Sangeet Bhojpuri (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1293/master.m3u8",
-    "category": "মিউজিক চ্যানেল"
+    "name": "Power Turk",
+    "logo": "https://s3.aynaott.com/storage/c4f27e64c99b50629e7021b99ac9387a",
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8"
   },
   {
     "id": 218,
-    "name": "Sangeet Marathi (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1229/master.m3u8",
-    "category": "মিউজিক চ্যানেল"
-  },
-  {
-    "id": 219,
-    "name": "ZB Music (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbmusic.png",
-    "url": "https://server.zillarbarta.com/zbmusic/index.m3u8",
-    "category": "মিউজিক চ্যানেল"
-  },
-  {
-    "id": 220,
-    "name": "Raj Musix Telugu (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1213/master.m3u8",
-    "category": "মিউজিক চ্যানেল"
-  },
-  {
-    "id": 221,
-    "name": "9X Jhakaas (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/6/master.m3u8",
-    "category": "মিউজিক চ্যানেল"
-  },
-  {
-    "id": 222,
-    "name": "Dhoom Music (720p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/1456/master.m3u8",
-    "category": "মিউজিক চ্যানেল"
-  },
-  {
-    "id": 223,
-    "name": "Spice FM",
-    "logo": "https://s3.aynaott.com/storage/d51be74cd5c23e19cb7e8c81029c2af9",
-    "url": "https://stream.spicefmbd.com/stream.m3u8",
-    "category": "মিউজিক চ্যানেল"
-  },
-  {
-    "id": 224,
-    "name": "Relaks Radio",
-    "logo": "https://s3.aynaott.com/storage/2127a03bd8ebe021b6bff9bdcdfb1973",
-    "url": "http://stream.spicefmbd.com/stream.m3u8",
-    "category": "মিউজিক চ্যানেল"
-  },
-  {
-    "id": 225,
-    "name": "Saudia Radio",
-    "logo": "https://s3.aynaott.com/storage/76d7d7446ee57ec14ff67c1678725d19",
-    "url": "https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8",
-    "category": "মিউজিক চ্যানেল"
-  },
-  {
-    "id": 226,
-    "name": "CVR Health (576p)",
-    "logo": "",
-    "url": "https://cdn.pishow.tv/ott/live/395/master.m3u8",
-    "category": "অন্যান্য"
-  },
-  {
-    "id": 227,
-    "name": "Travelxp HD (1080p) [Geo-blocked]",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
-    "url": "https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8",
-    "category": "অন্যান্য"
-  },
-  {
-    "id": 228,
-    "name": "Star Jalsha HD (720p)",
+    "name": "Star Jalsha HD",
     "logo": "https://i.imgur.com/IlufzR5.png",
-    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
-    "category": "অন্যান্য"
-  },
-  {
-    "id": 229,
-    "name": "TBS",
-    "logo": "https://s3.aynaott.com/storage/45a768728c7514ba59d1a0ccf806e222",
-    "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8",
-    "category": "অন্যান্য"
-  },
-  {
-    "id": 230,
-    "name": "Power Turk",
-    "logo": "https://s3.aynaott.com/storage/c4f27e64c99b50629e7021b99ac9387a",
-    "url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8",
-    "category": "অন্যান্য"
-  },
-  {
-    "id": 231,
-    "name": "PBS Kids",
-    "logo": "https://s3.aynaott.com/storage/e15930189f48df6d429c269bd1edea99",
-    "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
-    "category": "অন্যান্য"
+    "category": "বিনোদন চ্যানেল",
+    "country": "",
+    "stream_url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8"
   }
 ]
