@@ -11,12 +11,26 @@ const SITE_PAGES = [
   { href: 'privacy.html', title: 'প্রাইভেসি পলিসি', keywords: 'privacy' }
 ];
 
+function svg(inner) {
+  return '<svg viewBox="0 0 24 24" aria-hidden="true">' + inner + '</svg>';
+}
+
+const ICONS = {
+  menu: svg('<path d="M4 7h16M4 12h16M4 17h16"/>'),
+  search: svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'),
+  home: svg('<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/>'),
+  tv: svg('<rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 3l4 4 4-4"/>'),
+  siren: svg('<path d="M6 16v-5a6 6 0 0112 0v5"/><rect x="4" y="16" width="16" height="3" rx="1"/>'),
+  share: svg('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>'),
+  more: svg('<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>')
+};
+
 const NAV_ITEMS = [
-  { href: 'index.html', label: 'হোম', icon: '🏠' },
-  { href: 'iptv.html', label: 'টিভি', icon: '📺' },
-  { href: 'emergency.html', label: 'সেবা', icon: '🚨' },
-  { href: 'social.html', label: 'সোশ্যাল', icon: '🔗' },
-  { href: '#menu', label: 'মেনু', icon: '☰', isMenu: true }
+  { href: 'index.html', label: 'হোম', icon: ICONS.home },
+  { href: 'iptv.html', label: 'টিভি', icon: ICONS.tv },
+  { href: 'emergency.html', label: 'সেবা', icon: ICONS.siren },
+  { href: 'social.html', label: 'সোশ্যাল', icon: ICONS.share },
+  { href: '#menu', label: 'মেনু', icon: ICONS.menu, isMenu: true }
 ];
 
 function currentPage() {
@@ -29,12 +43,12 @@ function renderHeader() {
   el.innerHTML = `
     <header class="site-header">
       <div class="header-inner">
-        <button class="icon-btn" id="menu-toggle" aria-label="মেনু খুলুন" aria-expanded="false">☰</button>
+        <button class="icon-btn" id="menu-toggle" aria-label="মেনু খুলুন" aria-expanded="false">${ICONS.menu}</button>
         <a class="brand" href="index.html">
           <span class="brand-crown">👑</span>
           <span class="brand-name">ROMZAN EMPIRE</span>
         </a>
-        <button class="icon-btn" id="search-toggle" aria-label="খুঁজুন">🔍</button>
+        <button class="icon-btn" id="search-toggle" aria-label="খুঁজুন">${ICONS.search}</button>
       </div>
       <div class="search-panel" id="search-panel" hidden>
         <input type="search" id="site-search" placeholder="পাতা বা বিষয় খুঁজুন..." autocomplete="off">
