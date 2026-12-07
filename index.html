@@ -30,3 +30,98 @@
     <section>
       <h2 class="section-title">গুরুত্বপূর্ণ সেবা</h2>
       <div class="shortcut-grid">
+        <a class="shortcut" href="iptv.html">
+          <span class="sc-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 3l4 4 4-4"/></svg></span>
+          <span>লাইভ টিভি</span>
+        </a>
+        <a class="shortcut" href="emergency.html">
+          <span class="sc-icon"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0112 0v5"/><rect x="4" y="16" width="16" height="3" rx="1"/><path d="M12 4V2"/></svg></span>
+          <span>জরুরি সেবা</span>
+        </a>
+        <a class="shortcut" href="rudrapara.html">
+          <span class="sc-icon"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+          <span>রুদ্রপাড়া গ্রাম</span>
+        </a>
+        <a class="shortcut" href="baghra.html">
+          <span class="sc-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg></span>
+          <span>বাঘড়া ইউনিয়ন</span>
+        </a>
+        <a class="shortcut" href="sreenagar.html">
+          <span class="sc-icon"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <span>শ্রীনগর উপজেলা</span>
+        </a>
+        <a class="shortcut" href="about.html">
+          <span class="sc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+          <span>আমার পরিচিতি</span>
+        </a>
+      </div>
+    </section>
+
+    <a class="sos-strip" href="tel:999" aria-label="জাতীয় জরুরি সেবা ৯৯৯ কল করুন">
+      <span class="sos-icon"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></span>
+      <span class="sos-text">
+        <strong>জাতীয় জরুরি সেবা</strong>
+        <small>সার্বক্ষণিক · কল করতে চাপুন</small>
+      </span>
+      <span class="sos-number">৯৯৯</span>
+    </a>
+
+    <section>
+      <div class="section-head">
+        <h2 class="section-title">লাইভ টিভি</h2>
+        <a class="link-more" href="iptv.html">সব দেখুন</a>
+      </div>
+      <div class="card" id="iptv-preview">
+        <p class="muted">IPTV চ্যানেল শীঘ্রই যুক্ত হবে।</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">সর্বশেষ আপডেট</h2>
+      <div id="updates-list" class="card">
+        <p class="muted">এখনও কোনো আপডেট নেই।</p>
+      </div>
+    </section>
+
+    <section>
+      <a class="card link-card" href="social.html">
+        <span class="link-label">
+          <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+          সব সোশ্যাল মিডিয়া লিংক
+        </span>
+        <span class="arrow">›</span>
+      </a>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-bottomnav"></div>
+  <button id="back-to-top" class="back-to-top" aria-label="উপরে যান">↑</button>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    (async function () {
+      const channels = await loadJSON('channels.json', []);
+      const updates = await loadJSON('updates.json', { updates: [] });
+
+      const preview = document.getElementById('iptv-preview');
+      if (Array.isArray(channels) && channels.length) {
+        preview.innerHTML = '<div class="channel-preview-row">' +
+          channels.slice(0, 6).map(c =>
+            '<a class="channel-chip" href="iptv.html">' + escapeHTML(c.name) + '</a>'
+          ).join('') + '</div>';
+      }
+
+      const list = document.getElementById('updates-list');
+      if (updates.updates && updates.updates.length) {
+        list.innerHTML = updates.updates.map(u =>
+          '<div class="update-item"><strong>' + escapeHTML(u.title || '') + '</strong>' +
+          '<span class="muted">' + escapeHTML(u.date || '') + '</span>' +
+          '<p>' + escapeHTML(u.text || '') + '</p></div>'
+        ).join('');
+      }
+    })();
+  </script>
+</body>
+</html>
